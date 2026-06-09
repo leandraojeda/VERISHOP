@@ -1,0 +1,6 @@
+node_modules/
+dist/
+vite-out.txt
+vite-err.txt
+.DS_Store
+*.log
